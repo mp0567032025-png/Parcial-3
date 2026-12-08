@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú - La Esquina</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h2>La Esquina</h2>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="menu.html">Menú</a>
+      <a href="carrito.html">Carrito (<span id="cuenta">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <h1>Menú del restaurante</h1>
+    <p class="sub">Comida y bebidas en zonas separadas.</p>
+
+    <h2 class="titulo-grupo">Platos de comida</h2>
+    <div id="comida" class="grid"></div>
+
+    <h2 class="titulo-grupo bebidas">Zona de bebidas</h2>
+    <div id="bebidas" class="grid"></div>
+
+    <h2 class="titulo">Platillos completos</h2>
+    <p class="sub">Desayuno, almuerzo y cena.</p>
+
+    <h3 class="titulo-grupo">Desayunos</h3>
+    <div id="desayunos" class="grid"></div>
+
+    <h3 class="titulo-grupo">Almuerzos</h3>
+    <div id="almuerzos" class="grid"></div>
+
+    <h3 class="titulo-grupo">Cenas</h3>
+    <div id="cenas" class="grid"></div>
+  </main>
+
+  <footer class="pie">
+    <p>Abierto todos los días · 8:00 a 21:00 · El Salvador</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

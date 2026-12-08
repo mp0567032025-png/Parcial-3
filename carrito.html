@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito - La Esquina</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h2>La Esquina</h2>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="tienda.html">Tienda</a>
+      <a href="menu.html">Menú</a>
+      <a href="carrito.html">Carrito (<span id="cuenta">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <h1>Tu carrito</h1>
+
+    <div id="lista-carrito" class="caja"></div>
+    <p id="total" class="total">Total: $0.00</p>
+
+    <div class="caja">
+      <h2>Confirmar pedido</h2>
+
+      <label>Nombre
+        <input id="nombre" type="text" placeholder="Tu nombre">
+      </label>
+
+      <label>Teléfono
+        <input id="telefono" type="text" placeholder="Tu teléfono">
+      </label>
+
+      <label>Entrega
+        <select id="entrega">
+          <option value="Recoger en tienda">Recoger en tienda</option>
+          <option value="A domicilio">A domicilio (+$1.50)</option>
+        </select>
+      </label>
+
+      <button class="btn" onclick="confirmarPedido()">Confirmar pedido</button>
+      <button class="btn gris" onclick="vaciarCarrito()">Vaciar carrito</button>
+      <p id="mensaje" class="mensaje"></p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <p>Abierto todos los días · 8:00 a 21:00 · El Salvador</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
